@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # 🎬 Movie Explorer
+=======
+🎬 Movie Explorer
+>>>>>>> 0c0c565e0d541d1486a3a476ab3b2a8a8bbcfc1a
 
 ### Discover Movies. Explore Details. Save Your Favorites.
 
@@ -197,4 +201,28 @@ Some features that could be added in future versions:
 
 ## ⚠️ Disclaimer
 
+<<<<<<< HEAD
 Movie Explorer uses the
+=======
+Movie Explorer uses the TMDB API but is not endorsed or certified by TMDB.
+
+This application is designed for movie discovery and information. It does not provide full movie streaming.
+
+Movie data and images are provided by TMDB.
+
+---
+
+## 👩‍💻 Author
+
+**Amira Ouiddad**
+
+Web Full Stack Developer – Student
+
+**Project:** Movie Explorer
+
+---
+
+<p align="center">
+  Made with ❤️ using React.js
+</p>
+>>>>>>> 0c0c565e0d541d1486a3a476ab3b2a8a8bbcfc1a
